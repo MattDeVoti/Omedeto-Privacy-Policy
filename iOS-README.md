@@ -1,4 +1,4 @@
-# Privacy Policy — Omedeto
+# iOS Privacy Policy — Omedeto
 
 _Last updated: October 2, 2026_
 
